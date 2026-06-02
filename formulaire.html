@@ -1,0 +1,200 @@
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+  <title>Reservation</title>
+  <link rel="stylesheet" href="formulaire.css">
+</head>
+
+<body>
+  <div><a href="destination.html"><button id="back"><i class="fa-solid fa-arrow-left"></i></button></a></div>
+       </button></a>
+  <!--section contact-->
+  <section id="contact">
+    <div class="container">
+      <div class="title">
+        <h3>Formulaire de Reservation</h3>
+      </div>
+
+      <form action="php/book.php" method="post">
+        <div class="info">
+          <h5>information personnelles</h5>
+        </div>
+        <div id="info-perso">
+          <input type="text" name="Nom" placeholder=" votre nom complet" required>
+
+          <input type="text" name="Telephone" placeholder="Telephone" required>
+
+          <select name="Genre">
+            <option value="M.">Homme</option>
+            <option value="Mme">Femme</option>
+          </select>
+
+          <input type="email" name="Email" placeholder="Email" required="">
+        </div>
+        <div class="info">
+          <h5>Details visite</h5>
+        </div>
+
+        <div id="info-visite">
+          <div>
+            <input type="text" placeholder="Parc de Waza" disabled>
+            <input type="text" name="Destination" placeholder="Parc de Waza" value="Parc de Wasa" hidden>
+
+            <input type="text" placeholder="Touristique Express" disabled>
+            <input type="text" name="Guide" placeholder="Touristique Express" value="Touristique Express" hidden>
+
+
+            <input type="date" name="date" required>
+          </div>
+
+
+
+          <select name="Formule">
+            <option value="Solo">Solo</option>
+            <option value="Duo">duo</option>
+            <option value="Trio">Trio</option>
+            <option value="Famille">Famille (3 et plus)</option>
+          </select>
+          <script>
+
+
+            function toggleSection(sectionId) {
+              var section = document.getElementById(sectionId);
+              if (section.style.display === "block") {
+                section.style.display = "none";
+              } else {
+                section.style.display = "block";
+              }
+            }
+
+          </script>
+
+
+          <input type="number" name="Budget" placeholder="Estimez votre budget" required>
+          
+          <div style="display: flex;">
+            <legend>Cliquer sur l'option correspondante à la formule choisie</legend><br>
+            <section onclick="toggleSection('solo')"><a id="bt1" href="#info-visite">Solo</a></section>
+            <section onclick="toggleSection('duo')"><a id="bt2" href="#info-visite">Duo</a></section>
+            <section onclick="toggleSection('trio')"><a id="bt3" href="#info-visite">Trio</a></section>
+            <section onclick="toggleSection('mifa')"><a id="bt4" href="#info-visite">Famille</a></section>
+
+          </div> 
+        </div>
+
+
+        <div class="info">
+          <h5>Details Visiteurs</h5>
+        </div>
+
+        
+        <section id="mifa">
+         
+          <div id="info-visite">
+            <section style="font-size: 2vw;margin-bottom: 1vw;" onclick="toggleSection('mifa')"><a id="bt4" href="#info-visite">Famille</a></section>
+            <legend>Responsable</legend>
+            <input type="text" name="visiteur7Nom" placeholder="Nom">
+            <input type="text" name="visiteur7Prenom" placeholder="Prenom">
+            <section onclick="toggleSection('mifa')"><a id="bt1" href="#info-visite">Fermer</a></section>
+          </div>
+
+        </section>
+        <section id="solo">
+          
+          <div id="info-visite">
+            <section style="font-size: 2vw;margin-bottom: 1vw;" onclick="toggleSection('solo')"><a id="bt1" href="#info-visite">Solo</a></section>
+            <legend>Visiteurs</legend>
+            <input type="text" name="visiteur1Nom" placeholder="Nom">
+            <input type="text" name="visiteur1Prenom" placeholder="Prenom">
+            <section onclick="toggleSection('solo')"><a id="bt1" href="#info-visite">Fermer</a></section>
+          </div>
+
+        </section>     
+        
+        <section id="duo">
+          
+          <div id="info-visite">
+            <section style="font-size: 2vw;margin-bottom: 1vw;" onclick="toggleSection('duo')"><a id="bt2" href="#info-visite">Duo</a></section>
+            <legend>Visiteurs</legend>
+            <input type="text" name="visiteur2Nom" placeholder="Nom">
+            <input type="text" name="visiteur2Prenom" placeholder="Prenom">
+          </div>
+
+          <div id="info-visite">
+            <legend>visiteur 2</legend>
+            <input type="text" name="visiteur3Nom" placeholder="Nom">
+            <input type="text" name="visiteur3Prenom" placeholder="Prenom">
+            <section onclick="toggleSection('duo')"><a id="bt1" href="#info-visite">Fermer</a></section>
+          </div>
+        </section>
+        <section id="trio">
+           
+
+              <div id="info-visite">
+              <legend>Visiteurs</legend>
+              <section style="font-size: 2vw;margin-bottom: 1vw;" onclick="toggleSection('trio')"><a id="bt3" href="#info-visite">Trio</a></section>
+              <input type="text" name="visiteur4Nom" placeholder="Nom">
+              <input type="text" name="visiteur4Prenom" placeholder="Prenom">
+            </div>
+            <div id="info-visite">
+              <legend>visiteur 2</legend>
+              <input type="text" name="visiteur5Nom" placeholder="Nom">
+              <input type="text" name="visiteur5Prenom" placeholder="Prenom">
+            </div>
+
+          <div id="info-visite" >
+            <legend>visiteur 3</legend>
+            <input type="text" name="visiteur6Nom" placeholder="Nom">
+            <input type="text" name="visiteur6Prenom" placeholder="Prenom">
+            <section onclick="toggleSection('trio')"><a id="bt1" href="#info-visite">Fermer</a></section>
+          </div>
+            </section>
+  
+            
+        <!-- <section id="trio">
+          <div id="info-visite2">
+            <legend>visiteur 1</legend>
+            <input type="text" nam="visiteur1Nom" placeholder="Nom">
+            <input type="text" nam="visiteur1Prenom" placeholder="Prenom">
+          </div>
+
+          <div id="info-visite2">
+            <legend>visiteur 2</legend>
+            <input type="text" nam="visiteur2Nom" placeholder="Nom">
+            <input type="text" nam="visiteur2Prenom" placeholder="Prenom">
+          </div>
+           
+
+          <div id="info-visite2" >
+            <legend>visiteur 2</legend>
+            <input type="text" nam="visiteur2Nom" placeholder="Nom">
+            <input type="text" nam="visiteur2Prenom" placeholder="Prenom">
+          </div>
+        </section>
+        <section id="mifa">
+          <div id="info-visite2">
+            <legend>Responsable</legend>
+            <input type="text" nam="visiteur2Nom" placeholder="Nom">
+            <input type="text" nam="visiteur2Prenom" placeholder="Prenom">
+          </div>
+        </section>-->
+
+        <button type="submit">Réserver</button>
+      </form>
+    </div>
+
+    </div>
+
+  </section>
+
+  </div>
+  </div>
+  </div>
+  </section>
+</body>
+
+</html>

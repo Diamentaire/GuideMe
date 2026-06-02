@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Decouvrir le Cameroun</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+</head>
+<body>
+    <header>
+        <div class="logo-nav">
+            <div class="logo">Guide<span>Me</span></div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li class="butn"><a href="formulaire.html">Reserver</a></li>
+                </ul>
+            </nav>
+        </div>
+        
+        <img src="he.jpg" alt="chute de la lobé">
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Decouvrir les merveilles <br> du Continent camerounais</h1>
+            </div>
+        </section>
+        
+    </header>
+    <main>
+        <section class="option-filter">
+            <div class="logo"  hidden>Guide<span>Me</span></div>
+            <div class="filter">
+                <div class="search-filter">
+                    <div>
+                        <label for="categoryFilter">
+                            <select id="categoryFilter" class="btn sticky-select">
+                                <option value="">Type de Destinations</option>
+                                <option value="musee">Musées</option>
+                                <option value="parc_national">Parcs Nationaux</option>
+                                <option value="palais">Palais</option>
+                                <option value="reserve_naturelle">Réserves Naturelles</option>
+                                <option value="pics_montagnes">Pics et Montagnes</option>
+                                <option value="chutes_eau">Chutes d'Eau</option>
+                                <option value="plage">Plages</option>
+                                <option value="monument">Monuments</option>
+                            </select>
+                        </label>       
+                    </div>
+                    <div>
+                        <select class="btn  sticky-select" id="budget-filter">
+                            <option>Budget</option>
+                            <option>Moins de 100.000frs</option>
+                            <option>100.000frs - 250.000frs</option>
+                            <option>Plus de 250.000frs</option>
+                        </select>
+                    </div>
+                    <div>    
+                        <select class="btn sticky-select" id="period-filter">
+                            <option>Période de visite</option>
+                            <option>Janvier - Mars</option>
+                            <option>Avril - Juin</option>
+                            <option>Juillet - Septembre</option>
+                            <option>Octobre - Decembre</option>
+                        </select>
+                    </div>
+                    <div>
+                        <input class="btn sticky-select" type="text" id="searchInput" placeholder="Rechercher...">
+                    </div>
+                </div>
+            </div>
+            <nav hidden>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li class="butn"><a href="#contact">Reserver</a></li>
+                </ul>
+            </nav>
+        </section>
+
+        <section class="popular-destination" id="popular-destination" hidden>
+            <fieldset>
+                <legend>Populaires en ce Moment</legend>
+                <div class="destination" data-category="monument" data-budget="Moins de 100.000frs" data-period="Octobre - Decembre">
+                    <img src="reunif.jpg" alt="Monument de la Réunification">
+                    <h3>Monument de la Réunification</h3>
+                    <p>Situé à Yaoundé, ce monument célèbre la réunification du Cameroun français et du Cameroun britannique en 1961.</p>
+                    <div class="choix">
+                        <a href="reuni.html"><button class="choix1">En Savoir plus</button></a>
+                        <a href="formulaire.html"><button class="choix2">Reserver</button></a>
+                    </div>
+                </div>
+                <div class="destination" data-category="plage" data-budget="Moins de 100.000frs" data-period="Octobre - Decembre">
+                    <img src="plage_limbé.jpg" alt="Plage de Limbe">
+                    <h3>Plage de Limbe</h3>
+                    <p>La Plage de Limbe est connue pour son sable noir et ses vues imprenables sur le Mont Cameroun. C'est un lieu idéal pour les promenades et les couchers de soleil.</p>
+                    <div class="choix">
+                        <a href="limbe.html"><button class="choix1">En Savoir plus</button></a>
+                        <a href="formulaire.html"><button class="choix2">Reserver</button></a>
+                    </div>
+                </div>
+                <div class="destination" data-category="musee" data-budget="Moins de 100.000frs" data-period="Janvier - Mars">
+                    <img src="musee_maritime.jpg" alt="Musée Maritime de Douala">
+                    <h3>Musée Maritime de Douala</h3>
+                    <p>Le Musée Maritime de Douala est dédié à la préservation et à la présentation de l'histoire maritime du Cameroun et du Golfe de Guinée. Il offre un aperçu fascinant de l'importance maritime de la région.</p>
+                    <div class="choix">
+                        <a href="destination.html"><button class="choix1">En Savoir plus</button></a>
+                        <a href="formulaire.html"><button class="choix2">Reserver</button></a>
+                    </div>
+                </div>
+                <div class="destination" data-category="pics_montagnes" data-budget="100.000frs - 250.000frs" data-period="Janvier - Mars">
+                    <img src="monts mandara.jpg" alt="Monts Mandaras">
+                    <h3>Monts Mandaras</h3>
+                    <p>Les monts Mandara sont un massif montagneux volcanique situé à la frontière entre le Cameroun et le Nigeria. Leur point culminant est le mont Oupay avec 1 494 mètres d'altitude.</p>
+                    <div class="choix">
+                    <a href="destination.html"><button class="choix1">En Savoir plus</button></a> 
+                    <a href="formulaire.html"><button class="choix2">Reserver</button></a>
+                    </div>
+                </div>
+            </fieldset>
+       </section>
+
+        <section class="destinations" id="desti-contenair">
+            <h1>Catalogue...</h1>
+            <div class="destinations-container" id="destinations-container">
+                <div class="destination" data-category="musee" data-budget="Moins de 100.000frs" data-period="Janvier - Mars">
+                    <img src="musée des bamouns.jpg" alt="Musée des Bamouns">
+                    <h3>Musée des Bamouns</h3>
+                    <p>Le musée des rois Bamoun est un musée d'art et d'histoire situé à Foumban, dans la région de l'Ouest du Cameroun. Il est consacré à la présentation et à la conservation des objets d'art et d'histoire du royaume Bamoun.</p>
+                    <div class="choix">
+                       <a href="m-bamoun.html"><button class="choix1">En Savoir plus</button></a>
+                       <a href="formulaire.html"><button class="choix2">Reserver</button></a>
+                    </div>
+                </div>
+                <div class="destination" data-category="chutes_eau" data-budget="Moins de 100.000frs" data-period="Juillet - Septembre">
+                    <img src="lobé.jpg" alt="Chutes de la Lobé">
+                    <h3>Chutes de la Lobé</h3>
+                    <p>Les chutes de la Lobé se trouvent au sud du Cameroun, à sept kilomètres au sud de Kribi. Elles ont la particularité rare que le fleuve Lobé se jette directement dans l'océan Atlantique.</p>
+                    <div class="choix">
+                        <a href="lobe.html"><button class="choix1">En Savoir plus</button></a>
+                        <a href="formulaire.html"><button class="choix2">Reserver</button></a>
+                    </div>
+                </div>
+                <div class="destination" data-category="musee" data-budget="100.000frs - 250.000frs" data-period="Octobre - Decembre">
+                    <img src="Musée_National_de_yaoundé.JPG" alt="Musée National de Yaoundé">
+                    <h3>Musée National de Yaoundé</h3>
+                    <p>Le Musée National de Yaoundé présente l'histoire et la culture du Cameroun à travers des expositions d'artefacts, d'objets d'art et d'objets quotidiens.</p>
+                    <div class="choix">
+                        <a href="centre.html"><button class="choix1">En Savoir plus</button></a>
+                        <a href="formulaire.html"><button class="choix2">Reserver</button></a>
+                    </div>
+                </div>
+                <div class="destination" data-category="parc_national" data-budget="Plus de 250.000frs" data-period="Octobre - Decembre">
+                    <img src="parc de waza.jpg" alt="Parc National de Waza">
+                    <h3>Parc de Waza</h3>
+                    <p>Le parc national de Waza est l'un des parcs nationaux du Cameroun, situé dans l'extrême nord du pays, près de Waza. Il couvre une superficie de 1 700 km² et est réputé pour sa faune, notamment les éléphants et les antilopes.</p>
+                    <div class="choix">
+                        <a href="destination.html"><button class="choix1">En Savoir plus</button></a>
+                        <a href="formulaire.html"><button class="choix2">Reserver</button></a>
+                    </div>
+                </div>
+                <div class="destination" data-category="pics_montagnes" data-budget="100.000frs - 250.000frs" data-period="Avril - Juin">
+                    <img src="mont camer.webp" alt="Mont Cameroun">
+                    <h3>Mont Cameroun</h3>
+                    <p>Le mont Cameroun est un volcan actif et le point culminant de la ligne du Cameroun, avec une altitude estimée entre 4 040 et 4 095 mètres. Il est connu pour ses éruptions volcaniques et ses coulées de lave.</p>
+                    <div class="choix">
+                        <a href="mont-cam.html"><button class="choix1">En Savoir plus</button></a>
+                        <a href="formulaire.html"><button class="choix2">Reserver</button></a>
+                    </div>
+                </div>
+                <div class="destination" data-category="plage" data-budget="100.000frs - 250.000frs" data-period="Janvier - Mars">
+                    <img src="manoka.jpg" alt="Plage de Manoka">
+                    <h3>Plage de Manoka</h3>
+                    <p>La Plage de Manoka est une plage isolée située sur l'île de Manoka, dans le Littoral. Elle est connue pour son sable blanc et ses eaux cristallines, offrant une expérience paisible loin de l'agitation urbaine.</p>
+                    <div class="choix">
+                        <a href="destination.html"><button class="choix1">En Savoir plus</button></a>
+                        <a href="formulaire.html"><button class="choix2">Reserver</button></a>
+                    </div>
+                </div>
+                <div class="destination" data-category="monument" data-budget="Moins de 100.000frs" data-period="Octobre - Decembre">
+                    <img src="reunif.jpg" alt="Monument de la Réunification">
+                    <h3>Monument de la Réunification</h3>
+                    <p>Situé à Yaoundé, ce monument célèbre la réunification du Cameroun français et du Cameroun britannique en 1961.</p>
+                    <div class="choix">
+                        <a href="destination.html"><button class="choix1">En Savoir plus</button></a>
+                        <a href="formulaire.html"><button class="choix2">Reserver</button></a>
+                    </div>
+                </div>
+                <div class="destination" data-category="reserve_naturelle" data-budget="Plus de 250.000frs" data-period="Janvier - Mars">
+                    <img src="reserve_de_la_faune_de_la_benoué.jpg" alt="Réserve de Faune de Bénoué">
+                    <h3>Réserve de Faune de Bénoué</h3>
+                    <p>La réserve de faune de Bénoué est située dans le Nord du Cameroun, connue pour ses paysages diversifiés et ses populations d'animaux sauvages, dont les éléphants et les hippopotames.</p>
+                    <div class="choix">
+                        <a href="destination.html"><button class="choix1">En Savoir plus</button></a>
+                        <a href="formulaire.html"><button class="choix2">Reserver</button></a>
+                    </div>
+                </div>
+                <div class="destination" data-category="chutes_eau" data-budget="100.000frs - 250.000frs" data-period="Juillet - Septembre">
+                    <img src="ekom.jpg" alt="Chutes de l'Ekom Nkam">
+                    <h3>Chutes de l'Ekom Nkam</h3>
+                    <p>Les chutes de l'Ekom Nkam sont situées dans la région du Moungo et offrent un spectacle impressionnant avec une cascade de 80 mètres de hauteur.</p>
+                    <div class="choix">
+                        <a href="chute d'ekom.html"><button class="choix1">En Savoir plus</button></a>
+                        <a href="formulaire.html"><button class="choix2">Reserver</button></a>
+                    </div>
+                </div>
+                <div class="destination" data-category="musee" data-budget="Moins de 100.000frs" data-period="Octobre - Decembre">
+                    <img src="doual'art.jpg" alt="Musée d'Art de Douala">
+                    <h3>Musée d'Art de Douala</h3>
+                    <p>Le Musée d'Art de Douala est dédié à l'art contemporain et traditionnel camerounais, mettant en valeur la créativité et la richesse culturelle du pays.</p>
+                    <div class="choix">
+                        <a href="destination.html"><button class="choix1">En Savoir plus</button></a>
+                        <a href="formulaire.html"><button class="choix2">Reserver</button></a>
+                    </div>
+                </div>
+                <div class="destination" data-category="plage" data-budget="Moins de 100.000frs" data-period="Octobre - Decembre">
+                    <img src="plage_limbé.jpg" alt="Plage de Limbe">
+                    <h3>Plage de Limbe</h3>
+                    <p>La Plage de Limbe est connue pour son sable noir et ses vues imprenables sur le Mont Cameroun. C'est un lieu idéal pour les promenades et les couchers de soleil.</p>
+                    <div class="choix">
+                        <a href="destination.html"><button class="choix1">En Savoir plus</button></a>
+                        <a href="formulaire.html"><button class="choix2">Reserver</button></a>
+                    </div>
+                </div>
+                <div class="destination" data-category="parc_national" data-budget="100.000frs - 250.000frs" data-period="Janvier - Mars">
+                    <img src="Parc National de Korup.JPG" alt="Parc National de Korup">
+                    <h3>Parc National de Korup</h3>
+                    <p>Le parc national de Korup, situé dans le Sud-Ouest du Cameroun, est une forêt tropicale avec une biodiversité exceptionnelle, abritant de nombreuses espèces rares et menacées.</p>
+                    <div class="choix">
+                        <a href="destination.html"><button class="choix1">En Savoir plus</button></a>
+                        <a href="formulaire.html"><button class="choix2">Reserver</button></a>
+                    </div>
+                </div>
+                <div class="destination" data-category="musee" data-budget="Moins de 100.000frs" data-period="Janvier - Mars">
+                    <img src="musee_maritime.jpg" alt="Musée Maritime de Douala">
+                    <h3>Musée Maritime de Douala</h3>
+                    <p>Le Musée Maritime de Douala est dédié à la préservation et à la présentation de l'histoire maritime du Cameroun et du Golfe de Guinée. Il offre un aperçu fascinant de l'importance maritime de la région.</p>
+                    <div class="choix">
+                        <a href="destination.html"><button class="choix1">En Savoir plus</button></a>
+                        <a href="formulaire.html"><button class="choix2">Reserver</button></a>
+                    </div>
+                </div>
+                <div class="destination" data-category="pics_montagnes" data-budget="100.000frs - 250.000frs" data-period="Janvier - Mars">
+                    <img src="monts mandara.jpg" alt="Monts Mandaras">
+                    <h3>Monts Mandaras</h3>
+                    <p>Les monts Mandara sont un massif montagneux volcanique situé à la frontière entre le Cameroun et le Nigeria. Leur point culminant est le mont Oupay avec 1 494 mètres d'altitude.</p>
+                    <div class="choix">
+                    <a href="destination.html"><button class="choix1">En Savoir plus</button></a> 
+                    <a href="formulaire.html"><button class="choix2">Reserver</button></a>
+                    </div>
+                </div>
+                <div class="destination" data-category="monument" data-budget="100.000frs - 250.000frs" data-period="Avril - Juin">
+                    <img src="victoire.jpg" alt="Cathédrale Notre-Dame des Victoires">
+                    <h3>Cathédrale Notre-Dame des Victoires</h3>
+                    <p>Située à Yaoundé, cette cathédrale est l'une des plus grandes églises du Cameroun et un site architectural majeur.</p>
+                    <div class="choix">
+                        <a href="destination.html"><button class="choix1">En Savoir plus</button></a>
+                        <a href="formulaire.html"><button class="choix2">Reserver</button></a>
+                    </div>
+                </div>
+                
+                <div class="destination" data-category="plage" data-budget="100.000frs - 250.000frs" data-period="Octobre - Decembre">
+                    <img src="plage_kribi.jpg" alt="Plage de Kribi">
+                    <h3>Plage de Kribi</h3>
+                    <p>La Plage de Kribi est connue pour son sable fin et ses eaux claires. C'est un lieu idéal pour des baignades et des promenades en bord de mer.</p>
+                    <div class="choix">
+                        <a href="destination.html"><button class="choix1">En Savoir plus</button></a>
+                        <a href="formulaire.html"><button class="choix2">Reserver</button></a>
+                    </div>
+                </div> 
+                <div class="destination" data-category="palais" data-budget="Moins de 100.000frs" data-period="Octobre - Decembre">
+                    <img src="royal_palace.jpg" alt="Palais Royal de Foumban">
+                    <h3>Palais Royal de Foumban</h3>
+                    <p>Le Palais Royal de Foumban est la résidence du sultan Bamoun et un important site historique et culturel, situé dans la région de l'Ouest.</p>
+                    <div class="choix">
+                        <a href="destination.html"><button class="choix1">En Savoir plus</button></a>
+                        <a href="formulaire.html"><button class="choix2">Reserver</button></a>
+                    </div>
+                </div>
+                               
+                <div class="destination" data-category="pics_montagnes" data-budget="100.000frs - 250.000frs" data-period="Avril - Juin">
+                    <img src="monts_bamboutos.jpg" alt="Monts Bamboutos">
+                    <h3>Monts Bamboutos</h3>
+                    <p>Les Monts Bamboutos sont une chaîne de montagnes dans la région de l'Ouest, offrant des paysages diversifiés et des sentiers de randonnée spectaculaires.</p>
+                    <div class="choix">
+                        <a href="mont bamboutos.html"><button class="choix1">En Savoir plus</button></a>
+                        <a href="formulaire.html"><button class="choix2">Reserver</button></a>
+                    </div>
+                </div>
+                <div class="destination" data-category="palais" data-budget="Moins de 100.000frs" data-period="Avril - Juin">
+                    <img src="roi_bell.jpg" alt="Palais des Rois Bell">
+                    <h3>Palais des Rois Bell</h3>
+                    <p>Situé à Douala, ce palais est un symbole de la royauté Douala et de l'histoire précoloniale de la ville.</p>
+                    <div class="choix">
+                        <a href="destination.html"><button class="choix1">En Savoir plus</button></a>
+                        <a href="formulaire.html"><button class="choix2">Reserver</button></a>
+                    </div>
+                </div>
+                
+                <div class="destination" data-category="parc_national" data-budget="Plus de 250.000frs" data-period="Janvier - Fevrier">
+                    <img src="th.jpg" alt="Parc National de Bouba Ndjidda">
+                    <h3>Parc National de Bouba Ndjidda</h3>
+                    <p>Le parc national de Bouba Ndjidda est situé dans la région du Nord, en bordure du Tchad. Ce parc est traversé par de nombreux cours d'eau saisonniers et par une rivière permanente, le mayo Sénaroua.</p>
+                    <div class="choix">
+                        <a href="destination.html"><button class="choix1">En Savoir plus</button></a>
+                        <a href="formulaire.html"><button class="choix2">Reserver</button></a>
+                    </div>
+                </div>
+                <div class="destination" data-category="musee" data-budget="100.000frs - 250.000frs" data-period="Avril - Juin">
+                    <img src="ethnographique.jpg" alt="Musée Ethnographique des Peuples de la Forêt">
+                    <h3>Musée Ethnographique des Peuples de la Forêt</h3>
+                    <p>Situé à Kribi, ce musée présente des collections ethnographiques des peuples forestiers du Cameroun.</p>
+                    <div class="choix">
+                        <a href="destination.html"><button class="choix1">En Savoir plus</button></a>
+                        <a href="formulaire.html"><button class="choix2">Reserver</button></a>
+                    </div>
+                </div>
+                <div class="destination" data-category="reserve_naturelle" data-budget="100.000frs - 250.000frs" data-period="Avril - Juin">
+                    <img src="reserve_du_dja.jpg" alt="Reserves Naturelles de Dja">
+                    <h3>Reserve Naturelle de Dja</h3>
+                    <p>La Reserve Naturelle de Dja, situé dans le Sud du Cameroun, est classé au patrimoine mondial de l'UNESCO. Il est connu pour sa vaste forêt tropicale et sa richesse en faune.</p>
+                    <div class="choix">
+                        <a href="destination.html"><button class="choix1">En Savoir plus</button></a>
+                        <a href="formulaire.html"><button class="choix2">Reserver</button></a>
+                    </div>
+                </div>
+                <div class="destination" data-category="monument" data-budget="Moins de 100.000frs" data-period="Janvier - Mars">
+                    <img src="liberté.jpg" alt="Monument de la Liberté">
+                    <h3>Monument de la Liberté</h3>
+                    <p>Situé à Douala, ce monument est dédié à la mémoire des combattants de la liberté et des héros nationaux du Cameroun.</p>
+                    <div class="choix">
+                        <a href="destination.html"><button class="choix1">En Savoir plus</button></a>
+                        <a href="formulaire.html"><button class="choix2">Reserver</button></a>
+                    </div>
+                </div>
+                <div id="noMatches" style="display: none;">Aucune correspondance</div>
+
+               
+            </div>
+            <div class="pagination">
+                <button class="btn" id="prevPage" disabled>Précédent</button>
+    <!--        <div id="pageNumbers"></div>-->
+                <button class="btn" id="nextPage">Suivant</button>
+              </div>
+        </section>
+    </main>    
+    <footer>
+        <p>GuideMe &copy; 2024 , Voyages</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

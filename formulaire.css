@@ -1,0 +1,242 @@
+body {
+    font-family: 'poppins';
+    background-color: #ecf4ea;
+}
+
+#but {
+    width: 5vw;
+    height: 5vw;
+    font-size: 4vw;
+    background-color: #16ac37;
+    border-radius: 0.75vw;
+}
+
+section#contact {
+    /* background-color: #f9f9fb; */
+    padding: 80px 15px;
+    background-color: #ecf4ea;
+}
+
+section#contact .container {
+    max-width: 900px;
+    /* height: 90vh; */
+    /* max-height: 100%; */
+    margin: 0px auto;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 60px 10px;
+    box-sizing: border-box;
+    border-radius: 15px;
+    box-shadow: 0px 10px 50px -10px #d6d6d6;
+}
+
+section#contact .container .title {
+    text-align: center;
+
+    color: #16ac37;
+    position: relative;
+    bottom: 98px;
+}
+
+section#contact .container .title h6 {
+    font-size: 1.2em;
+}
+
+section#contact .container .title h3 {
+    font-size: 3em;
+    font-weight: lighter;
+}
+
+section#contact .container form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    max-width: 600px;
+}
+
+section#contact .container form #info-perso {
+    justify-content: space-between;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    width: 110%;
+}
+
+section#contact .container form input section#contact .container form select {
+    width: 45%;
+    margin: 10px 0;
+    padding: 10px 0;
+    box-sizing: border-box;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid#e4e4ec;
+    transition: 0.2s;
+}
+
+section#contact .container form input,
+
+section#contact .container form select {
+    margin: 15px 10px;
+    padding: 10px 0;
+    box-sizing: border-box;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid#e4e4ec;
+    transition: 0.3s;
+    font-family: 'poppins';
+}
+
+section#contact .container form #info-visite select {
+    border: 2px solid#e4e4ec;
+    border-left: 2px solid#e4e4ec;
+    border-right: 2px solid#e4e4ec;
+    border-bottom: 2px solid#e4e4ec;
+    transition: 0.5s;
+}
+
+section#contact .container form input:hover,
+section#contact .container form select:hover {
+
+    border-bottom: 2px solid #16ac37;
+}
+
+section#contact .container form #info-visite select:hover {
+    border: 2px solid#16ac37;
+    border-left: 2px solid#16ac37;
+    border-right: 2px solid#16ac37;
+    border-bottom: 2px solid#16ac37;
+}
+
+
+section#contact .container form button {
+    width: 148px;
+    height: 40px;
+    border-radius: 16px;
+    border: 3px solid #16ac37;
+    background-color: rgba(255, 255, 255, 0);
+    /* box-shadow: rgba(19, 19, 19, 0.533) 0px 10px 50px 0px; */
+    color: #16ac37;
+    font-weight: bold;
+    font-size: 1.2em;
+    cursor: pointer;
+    margin-top: 30px;
+    outline: none;
+    margin: 0 auto;
+    transition: 1s;
+}
+
+section#contact .container form button:hover {
+    transform: translateY(-5px);
+    box-shadow: #16ac37 0px 10px 50px 0px;
+    color: rgb(255, 255, 255);
+    background-color: #16ac37;
+}
+
+#info-visite {
+    display: block;
+    justify-content: space-between;
+    width: 100%;
+    /* margin-left: 20vw; */
+}
+
+#info-visite2 {
+    display: none;
+    justify-content: space-between;
+    width: 110%;
+    margin-left: 20vw;
+}
+
+
+#info-visite .select {
+    margin: 0, 3px;
+    ;
+}
+
+.info {
+    width: 100%;
+    height: 30px;
+    background-color: #16ac37;
+    position: relative;
+    bottom: 88px;
+    color: #000000;
+
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    border-radius: 50px;
+    margin: 20px 0px;
+}
+
+.info h5 {
+    font-weight: bolder;
+    font-size: 1.5em;
+}
+
+#info-visite,
+#info-perso {
+    position: relative;
+    bottom: 97px;
+}
+
+
+
+#solo ,#duo ,#trio ,#mifa{
+    margin-left: -15vw;
+    display: none;
+}
+#bt1,
+#bt2,
+#bt3,
+#bt4 {
+    margin-left: 1vw;
+    color: black;
+    text-decoration: none;
+    background-color:whitesmoke;
+    border: 1px solid#16ac37;
+    border-radius: 7px;
+    padding: 2px;
+    cursor: pointer;
+    transition: ease-in-out 0.3s ;
+}
+#bt1:hover,
+#bt2:hover,
+#bt3:hover,
+#bt4:hover{
+    color: whitesmoke#16ac37;
+    background-color:#16ac37;
+}
+legend{
+font-size:100%;
+}
+#back {
+    position: relative;
+    box-shadow: 0px 0px 15px 5px white;
+    border: 1em white;
+    background-color: rgb(22, 172, 55);
+    color: white;
+    font-size: 2vw;
+    width: 4vw;
+    height: 4vw;
+    border-radius: 0.25vw;
+    cursor: pointer;
+    transition: 0.5s ease-in-out;
+}
+#back:hover{
+   scale: 1.2;
+    box-shadow: 0px 0px 15px 5px #16ac37;
+}
+@media screen and (max-width:700px) {
+
+    #info-perso{
+        width: 10%;
+}
+        flex-direction: column;
+    }
+        
+       
